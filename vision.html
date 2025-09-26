@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision 2035 | KSREI Alumni Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Futuristic Vision Styles */
+        .vision-hero {
+            background: white
+            color: rgb(54, 52, 52);
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .vision-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+            animation: gridMove 20s linear infinite;
+        }
+        
+        @keyframes gridMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(10px, 10px); }
+        }
+        
+        .vision-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .vision-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Ultra-Compact Roadmap Design */
+        .futuristic-timeline {
+            padding: 40px 15px;
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 50%, #f8fafc 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .futuristic-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(102, 126, 234, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(118, 75, 162, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .timeline-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .timeline-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .timeline-header h2 {
+            font-size: 2rem;
+            color: #1e293b;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        
+        .timeline-header p {
+            font-size: 1rem;
+            color: #475569;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+        
+        /* Ultra-Compact Roadmap Container */
+        .timeline-roadmap {
+            position: relative;
+            margin-top: 40px;
+            padding: 25px 0;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Ultra-Compact Road Path */
+        .roadmap-path {
+            position: absolute;
+            top: 50%;
+            left: 20px;
+            right: 20px;
+            height: 6px;
+            background: linear-gradient(90deg, 
+                #4f46e5 0%,
+                #7c3aed 15%,
+                #ec4899 30%,
+                #f59e0b 45%,
+                #10b981 60%,
+                #06b6d4 75%,
+                #667eea 90%,
+                #764ba2 100%
+            );
+            transform: translateY(-50%);
+            border-radius: 3px;
+            z-index: 1;
+            box-shadow: 
+                0 2px 8px rgba(102, 126, 234, 0.3),
+                inset 0 1px 2px rgba(255, 255, 255, 0.2);
+            animation: roadShimmer 4s ease-in-out infinite;
+            overflow: hidden;
+        }
+        
+        @keyframes roadShimmer {
+            0%, 100% { 
+                box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3),
+                           inset 0 1px 2px rgba(255, 255, 255, 0.2);
+            }
+            50% { 
+                box-shadow: 0 3px 12px rgba(102, 126, 234, 0.4),
+                           inset 0 1px 2px rgba(255, 255, 255, 0.3);
+            }
+        }
+        
+        /* Ultra-Compact Road Lines */
+        .roadmap-path::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: repeating-linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0.9) 0px,
+                rgba(255, 255, 255, 0.9) 10px,
+                transparent 10px,
+                transparent 20px
+            );
+            transform: translateY(-50%);
+            animation: roadMovement 8s linear infinite;
+        }
+        
+        @keyframes roadMovement {
+            0% { background-position: 0px 0px; }
+            100% { background-position: 30px 0px; }
+        }
+        
+        /* Ultra-Compact Progress Overlay */
+        .roadmap-path::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                rgba(16, 185, 129, 0.8) 0%,
+                rgba(16, 185, 129, 0.4) 100%
+            );
+            border-radius: 3px;
+            animation: progressGlow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes progressGlow {
+            0% { opacity: 0.6; }
+            100% { opacity: 0.8; }
+        }
+        
+        /* Ultra-Compact Roadmap Items */
+        .roadmap-items {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 3;
+            margin: 0 30px;
+            gap: 8px;
+        }
+        
+        .roadmap-item {
+            flex: 1;
+            position: relative;
+            max-width: 160px;
+            min-height: 250px;
+        }
+        
+        /* Ultra-Compact Waypoint Markers */
+        .waypoint-marker {
+            width: 35px;
+            height: 35px;
+            margin: 0 auto 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.9rem;
+            font-weight: 800;
+            position: relative;
+            box-shadow: 
+                0 0 0 3px rgba(255, 255, 255, 1),
+                0 0 0 6px rgba(102, 126, 234, 0.2),
+                0 4px 12px rgba(102, 126, 234, 0.3);
+            animation: waypointPulse 3s ease-in-out infinite;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+        }
+        
+        .waypoint-marker::before {
+            content: attr(data-step);
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Waypoint Glow Effect */
+        .waypoint-marker::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, 
+                transparent 30%, 
+                rgba(255, 255, 255, 0.3) 50%, 
+                transparent 70%
+            );
+            animation: markerShine 3s ease-in-out infinite;
+            transform: rotate(45deg);
+        }
+        
+        @keyframes markerShine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            50% { transform: translateX(0%) translateY(0%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+        
+        @keyframes waypointPulse {
+            0%, 100% { 
+                box-shadow: 0 0 0 3px rgba(255, 255, 255, 1),
+                           0 0 0 6px rgba(102, 126, 234, 0.2),
+                           0 4px 12px rgba(102, 126, 234, 0.3);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 0 3px rgba(255, 255, 255, 1),
+                           0 0 0 9px rgba(102, 126, 234, 0.4),
+                           0 6px 15px rgba(102, 126, 234, 0.4);
+                transform: scale(1.05);
+            }
+        }
+        
+        .waypoint-marker:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 0 3px rgba(255, 255, 255, 1),
+                       0 0 0 10px rgba(102, 126, 234, 0.5),
+                       0 8px 18px rgba(102, 126, 234, 0.5);
+        }
+        
+        /* Status Indicators */
+        .roadmap-item.completed .waypoint-marker {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        
+        .roadmap-item.completed .waypoint-marker::before {
+            content: '✓';
+            font-size: 1rem;
+        }
+        
+        .roadmap-item.current .waypoint-marker {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            animation: currentActive 2s ease-in-out infinite;
+        }
+        
+        @keyframes currentActive {
+            0%, 100% { 
+                transform: scale(1);
+                filter: brightness(1);
+            }
+            50% { 
+                transform: scale(1.08);
+                filter: brightness(1.1);
+            }
+        }
+        
+        /* Ultra-Compact Milestone Cards */
+        .milestone-card {
+            background: linear-gradient(145deg, #d4d0d0 0%, #c6c9cc 100%);
+            border-radius: 12px;
+            padding: 12px 10px;
+            box-shadow: 
+                0 6px 15px rgba(0, 0, 0, 0.08),
+                0 1px 3px rgba(0, 0, 0, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            position: relative;
+            transform: translateY(15px);
+            opacity: 0;
+            animation: cardSlideUp 1s ease-out forwards;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+        }
+        
+        .milestone-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px 12px 0 0;
+        }
+        
+        .milestone-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 
+                0 12px 25px rgba(0, 0, 0, 0.12),
+                0 2px 8px rgba(0, 0, 0, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
+            border-color: rgba(102, 126, 234, 0.3);
+        }
+        
+        @keyframes cardSlideUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Ultra-Compact Typography */
+        .milestone-year {
+            font-size: 1.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 6px;
+            text-align: center;
+            letter-spacing: -0.2px;
+        }
+        
+        .milestone-title {
+            font-size: 0.9rem;
+            color: #1e293b;
+            margin-bottom: 8px;
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.2;
+        }
+        
+        .milestone-description {
+            color: #64748b;
+            line-height: 1.4;
+            margin-bottom: 10px;
+            font-size: 0.7rem;
+            text-align: center;
+            font-weight: 400;
+        }
+        
+        .milestone-features {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .milestone-features li {
+            padding: 3px 0;
+            color: #374151;
+            position: relative;
+            padding-left: 18px;
+            font-size: 0.65rem;
+            font-weight: 500;
+            line-height: 1.3;
+            transition: all 0.3s ease;
+        }
+        
+        .milestone-features li:hover {
+            color: #667eea;
+            transform: translateX(2px);
+        }
+        
+        .milestone-features li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 10px;
+            height: 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .milestone-features li::after {
+            content: '✓';
+            position: absolute;
+            left: 3px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-size: 0.45rem;
+            font-weight: bold;
+        }
+        
+        /* Ultra-Compact Road Signs */
+        .road-sign {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #1e293b 0%, #374151 100%);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 6px 6px 2px 2px;
+            font-size: 0.6rem;
+            font-weight: 700;
+            white-space: nowrap;
+            opacity: 0;
+            animation: signAppear 1.2s ease forwards;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+            letter-spacing: 0.2px;
+        }
+        
+        .road-sign::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 3px solid transparent;
+            border-top-color: #1e293b;
+            filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.2));
+        }
+        
+        @keyframes signAppear {
+            0% {
+                opacity: 0;
+                transform: translateX(-50%) translateY(-4px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+        
+        /* Ultra-Compact Mile Markers */
+        .mile-marker {
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+            border: 1px solid #667eea;
+            border-radius: 6px;
+            padding: 2px 6px;
+            font-size: 0.55rem;
+            font-weight: 700;
+            color: #667eea;
+            box-shadow: 0 2px 6px rgba(102, 126, 234, 0.2);
+            letter-spacing: 0.2px;
+            text-transform: uppercase;
+        }
+        
+        /* Ultra-Compact Destination Marker */
+        .destination-marker {
+            position: absolute;
+            right: -20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1rem;
+            box-shadow: 
+                0 0 0 3px rgba(255, 255, 255, 1),
+                0 0 0 6px rgba(16, 185, 129, 0.2),
+                0 6px 15px rgba(16, 185, 129, 0.3);
+            animation: destinationCelebrate 3s ease-in-out infinite;
+            z-index: 4;
+        }
+        
+        @keyframes destinationCelebrate {
+            0%, 100% { 
+                transform: translateY(-50%) scale(1) rotate(0deg);
+                box-shadow: 0 0 0 3px rgba(255, 255, 255, 1),
+                           0 0 0 6px rgba(16, 185, 129, 0.2),
+                           0 6px 15px rgba(16, 185, 129, 0.3);
+            }
+            25% { 
+                transform: translateY(-50%) scale(1.05) rotate(2deg);
+            }
+            50% { 
+                transform: translateY(-50%) scale(1.02) rotate(0deg);
+                box-shadow: 0 0 0 3px rgba(255, 255, 255, 1),
+                           0 0 0 9px rgba(16, 185, 129, 0.4),
+                           0 9px 20px rgba(16, 185, 129, 0.4);
+            }
+            75% { 
+                transform: translateY(-50%) scale(1.05) rotate(-2deg);
+            }
+        }
+        
+        /* Animation Delays */
+        .roadmap-item:nth-child(1) .milestone-card { animation-delay: 0.3s; }
+        .roadmap-item:nth-child(2) .milestone-card { animation-delay: 0.5s; }
+        .roadmap-item:nth-child(3) .milestone-card { animation-delay: 0.7s; }
+        .roadmap-item:nth-child(4) .milestone-card { animation-delay: 0.9s; }
+        .roadmap-item:nth-child(5) .milestone-card { animation-delay: 1.1s; }
+        
+        .roadmap-item:nth-child(1) .road-sign { animation-delay: 0.8s; }
+        .roadmap-item:nth-child(2) .road-sign { animation-delay: 1.0s; }
+        .roadmap-item:nth-child(3) .road-sign { animation-delay: 1.2s; }
+        .roadmap-item:nth-child(4) .road-sign { animation-delay: 1.4s; }
+        .roadmap-item:nth-child(5) .road-sign { animation-delay: 1.6s; }
+        
+        /* Vision Pillars */
+        .vision-pillars {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+            color: rgb(30, 29, 29);
+        }
+        
+        .pillars-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .pillar-card {
+            background: rgba(255,255,255,0.1);
+            padding: 40px 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .pillar-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .pillar-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .pillar-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        /* Impact Stats */
+        .impact-stats {
+            padding: 80px 20px;
+            background: white;
+        }
+        
+        .stats-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .stat-card {
+            padding: 30px;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+            animation: shimmer 3s ease infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            50% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+            100% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* CTA Section */
+        .vision-cta {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .cta-buttons {
+            margin-top: 40px;
+        }
+        
+        .btn-future {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 0 15px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 2px solid rgba(255,255,255,0.3);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .btn-future:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            color: white;
+            text-decoration: none;
+        }
+        
+        /* Additional container styles */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Enhanced section spacing */
+        section {
+            position: relative;
+        }
+        
+        /* Scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Improved animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Enhanced button styles */
+        .btn-future {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 0 10px 10px 10px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 2px solid rgba(255,255,255,0.3);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            font-size: 1rem;
+        }
+        
+        .btn-future:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            color: white;
+            text-decoration: none;
+        }
+        
+        /* Ultra-Compact Responsive Design */
+        @media (max-width: 1400px) {
+            .roadmap-items {
+                margin: 0 25px;
+                gap: 6px;
+            }
+            
+            .roadmap-item {
+                max-width: 140px;
+            }
+            
+            .milestone-card {
+                padding: 10px 8px;
+            }
+            
+            .destination-marker {
+                right: -18px;
+                width: 35px;
+                height: 35px;
+                font-size: 0.9rem;
+            }
+        }
+        
+        @media (max-width: 1200px) {
+            .timeline-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .roadmap-items {
+                margin: 0 20px;
+                gap: 4px;
+            }
+            
+            .roadmap-item {
+                max-width: 120px;
+                min-height: 220px;
+            }
+            
+            .milestone-card {
+                padding: 8px 6px;
+            }
+            
+            .waypoint-marker {
+                width: 30px;
+                height: 30px;
+                font-size: 0.8rem;
+                margin-bottom: 12px;
+            }
+            
+            .destination-marker {
+                width: 30px;
+                height: 30px;
+                font-size: 0.8rem;
+            }
+            
+            .milestone-year {
+                font-size: 1rem;
+            }
+            
+            .milestone-title {
+                font-size: 0.8rem;
+            }
+            
+            .milestone-description {
+                font-size: 0.6rem;
+            }
+            
+            .milestone-features li {
+                font-size: 0.6rem;
+                padding: 2px 0;
+                padding-left: 15px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            /* Ultra-Compact Mobile Roadmap Layout */
+            .futuristic-timeline {
+                padding: 25px 10px;
+            }
+            
+            .timeline-header h2 {
+                font-size: 1.5rem;
+            }
+            
+            .timeline-header p {
+                font-size: 0.8rem;
+                padding: 0 8px;
+            }
+            
+            .timeline-roadmap {
+                padding: 15px 10px;
+                margin-top: 25px;
+                border-radius: 12px;
+            }
+            
+            .roadmap-path {
+                top: 0;
+                left: 20px;
+                right: auto;
+                width: 4px;
+                height: calc(100% - 40px);
+                transform: none;
+                background: linear-gradient(to bottom, 
+                    #4f46e5 0%,
+                    #7c3aed 15%,
+                    #ec4899 30%,
+                    #f59e0b 45%,
+                    #10b981 60%,
+                    #06b6d4 75%,
+                    #667eea 90%,
+                    #764ba2 100%
+                );
+            }
+            
+            .roadmap-path::before {
+                top: 0;
+                left: 50%;
+                width: 1px;
+                height: 100%;
+                background: repeating-linear-gradient(
+                    to bottom,
+                    rgba(255, 255, 255, 0.9) 0px,
+                    rgba(255, 255, 255, 0.9) 8px,
+                    transparent 8px,
+                    transparent 16px
+                );
+                animation: roadMovementVertical 4s linear infinite;
+            }
+            
+            @keyframes roadMovementVertical {
+                0% { background-position: 0px 0px; }
+                100% { background-position: 0px 24px; }
+            }
+            
+            .roadmap-path::after {
+                width: 100%;
+                height: 40%;
+                background: linear-gradient(to bottom, 
+                    rgba(16, 185, 129, 0.6) 0%,
+                    rgba(16, 185, 129, 0.3) 100%
+                );
+            }
+            
+            .roadmap-items {
+                flex-direction: column;
+                margin: 0;
+                padding-left: 50px;
+                padding-right: 10px;
+                align-items: flex-start;
+                gap: 30px;
+            }
+            
+            .roadmap-item {
+                max-width: none;
+                width: 100%;
+                margin-bottom: 0;
+                position: relative;
+                min-height: auto;
+            }
+            
+            .waypoint-marker {
+                position: absolute;
+                left: -50px;
+                top: 15px;
+                margin: 0;
+                width: 25px;
+                height: 25px;
+                font-size: 0.7rem;
+            }
+            
+            .milestone-card {
+                width: 100%;
+                margin: 0;
+                padding: 10px 8px;
+            }
+            
+            .road-sign {
+                top: -25px;
+                left: -50px;
+                transform: none;
+                font-size: 0.5rem;
+                padding: 2px 4px;
+                width: 60px;
+                text-align: center;
+                border-radius: 4px 4px 1px 1px;
+            }
+            
+            .road-sign::after {
+                border-width: 2px;
+            }
+            
+            .mile-marker {
+                bottom: -18px;
+                left: -50px;
+                transform: none;
+                width: 40px;
+                text-align: center;
+                padding: 2px 3px;
+                font-size: 0.45rem;
+            }
+            
+            .destination-marker {
+                position: static;
+                margin: 15px 0 0 -50px;
+                width: 30px;
+                height: 30px;
+                font-size: 0.8rem;
+            }
+            
+            .milestone-year { 
+                font-size: 1rem; 
+            }
+            
+            .milestone-title { 
+                font-size: 0.75rem; 
+            }
+            
+            .milestone-description { 
+                font-size: 0.55rem; 
+            }
+            
+            .milestone-features li {
+                font-size: 0.5rem;
+                padding: 2px 0;
+                padding-left: 12px;
+            }
+            
+            .milestone-features li::before {
+                width: 6px;
+                height: 6px;
+            }
+            
+            .milestone-features li::after {
+                left: 2px;
+                font-size: 0.35rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .futuristic-timeline {
+                padding: 20px 8px;
+            }
+            
+            .timeline-header h2 { 
+                font-size: 1.3rem; 
+                line-height: 1.2;
+            }
+            
+            .timeline-header p { 
+                font-size: 0.7rem; 
+                padding: 0 4px;
+            }
+            
+            .timeline-roadmap {
+                padding: 12px 8px;
+                border-radius: 10px;
+            }
+            
+            .roadmap-items {
+                padding-left: 40px;
+                padding-right: 8px;
+                gap: 25px;
+            }
+            
+            .waypoint-marker {
+                left: -40px;
+                width: 22px;
+                height: 22px;
+                font-size: 0.6rem;
+            }
+            
+            .road-sign {
+                left: -40px;
+                width: 50px;
+                font-size: 0.45rem;
+                padding: 1px 3px;
+            }
+            
+            .mile-marker {
+                left: -40px;
+                width: 35px;
+                font-size: 0.4rem;
+                padding: 1px 2px;
+            }
+            
+            .milestone-year { 
+                font-size: 0.9rem; 
+            }
+            
+            .milestone-title { 
+                font-size: 0.7rem; 
+            }
+            
+            .milestone-description { 
+                font-size: 0.5rem; 
+            }
+            
+            .milestone-card {
+                padding: 8px 6px;
+            }
+            
+            .milestone-features li {
+                font-size: 0.45rem;
+                padding-left: 10px;
+            }
+            
+            .destination-marker {
+                margin-left: -40px;
+                width: 25px;
+                height: 25px;
+                font-size: 0.7rem;
+            }
+        }
+        
+        @media (max-width: 320px) {
+            .timeline-header h2 { 
+                font-size: 1.1rem; 
+            }
+            
+            .roadmap-items {
+                padding-left: 35px;
+                padding-right: 5px;
+            }
+            
+            .waypoint-marker {
+                left: -35px;
+                width: 20px;
+                height: 20px;
+                font-size: 0.5rem;
+            }
+            
+            .road-sign {
+                left: -35px;
+                width: 45px;
+                font-size: 0.4rem;
+                padding: 1px 2px;
+            }
+            
+            .mile-marker {
+                left: -35px;
+                width: 30px;
+                font-size: 0.35rem;
+                padding: 1px;
+            }
+            
+            .milestone-year { 
+                font-size: 0.8rem; 
+            }
+            
+            .milestone-title { 
+                font-size: 0.65rem; 
+            }
+            
+            .milestone-description { 
+                font-size: 0.45rem; 
+            }
+            
+            .milestone-card {
+                padding: 6px 4px;
+            }
+            
+            .milestone-features li {
+                font-size: 0.4rem;
+                padding-left: 8px;
+            }
+            
+            .destination-marker {
+                margin-left: -35px;
+                width: 22px;
+                height: 22px;
+                font-size: 0.65rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.png" alt="College Logo" class="logo-img">
+            </div>
+            <h1>KSREI Alumni Portal</h1>
+            <div class="auth-buttons">
+                <a href="login.html" class="bt-login">Login</a>
+                <a href="register.html" class="bt-register">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <header class="main-nav">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="about.html" class="dropdown-toggle active">About Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="welcome.html"><i class="fas fa-hand-paper"></i> Welcome</a></li>
+                        <li><a href="aim-objective.html"><i class="fas fa-bullseye"></i> Aim/Objective</a></li>
+                        <li><a href="vision.html" class="active"><i class="fas fa-eye"></i> Vision</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="alumni.html" class="dropdown-toggle">Alumni <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="mentor.html"><i class="fas fa-chalkboard-teacher"></i> Mentor</a></li>
+                        <li><a href="guest-lecture.html"><i class="fas fa-microphone"></i> Guest Lecture</a></li>
+                        <li><a href="volunteer.html"><i class="fas fa-hands-helping"></i> Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="reunion.html">Reunion</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Vision Hero Section -->
+        <section id="hero" class="vision-hero">
+            <div class="container">
+                <div class="fade-in">
+                    <h1>Our  Vision 2035</h1>
+                    <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto; line-height: 1.6;">
+                        Transforming KSREI into a world-renowned institution that shapes leaders, drives innovation, 
+                        and creates sustainable solutions for tomorrow's challenges.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Futuristic Timeline -->
+        <section id="timeline" class="futuristic-timeline">
+            <div class="timeline-container">
+                <div class="timeline-header fade-in">
+                    <h2><i class="fas fa-road"></i> Our Strategic Roadmap to Excellence</h2>
+                    <p style="font-size: 1.2rem; color: #4a5568; max-width: 700px; margin: 0 auto;">
+                        Follow our transformative journey from 2025 to 2035 as we navigate towards becoming a world-class institution
+                    </p>
+                </div>
+                
+                <div class="timeline-roadmap">
+                    <!-- Main Road Path -->
+                    <div class="roadmap-path"></div>
+                    
+                    <!-- Roadmap Items -->
+                    <div class="roadmap-items">
+                        <div class="roadmap-item completed">
+                            <div class="road-sign">Foundation Phase</div>
+                            <div class="waypoint-marker" data-step="1"></div>
+                            <div class="milestone-card">
+                                <div class="milestone-year">2025-2026</div>
+                                <h3 class="milestone-title">Foundation Excellence</h3>
+                                <p class="milestone-description">
+                                    Building the groundwork for future success through infrastructure and partnerships.
+                                </p>
+                                <ul class="milestone-features">
+                                    <li>Campus facilities upgrade</li>
+                                    <li>Industry partnerships</li>
+                                    <li>Faculty excellence</li>
+                                    <li>Digital transformation</li>
+                                </ul>
+                            </div>
+                            <div class="mile-marker">Mile 1</div>
+                        </div>
+                        
+                        <div class="roadmap-item current">
+                            <div class="road-sign">Innovation Phase</div>
+                            <div class="waypoint-marker" data-step="2"></div>
+                            <div class="milestone-card">
+                                <div class="milestone-year">2027-2028</div>
+                                <h3 class="milestone-title">Innovation Hub</h3>
+                                <p class="milestone-description">
+                                    Establishing ourselves as a center for research, innovation, and entrepreneurship.
+                                </p>
+                                <ul class="milestone-features">
+                                    <li>Research centers</li>
+                                    <li>Startup incubation</li>
+                                    <li>Global collaboration</li>
+                                    <li>Technology transfer</li>
+                                </ul>
+                            </div>
+                            <div class="mile-marker">Mile 2</div>
+                        </div>
+                        
+                        <div class="roadmap-item">
+                            <div class="road-sign">Recognition Phase</div>
+                            <div class="waypoint-marker" data-step="3"></div>
+                            <div class="milestone-card">
+                                <div class="milestone-year">2029-2030</div>
+                                <h3 class="milestone-title">Global Recognition</h3>
+                                <p class="milestone-description">
+                                    Achieving national prominence and international recognition for excellence.
+                                </p>
+                                <ul class="milestone-features">
+                                    <li>Top 50 ranking</li>
+                                    <li>International accreditation</li>
+                                    <li>Student exchanges</li>
+                                    <li>Research excellence</li>
+                                </ul>
+                            </div>
+                            <div class="mile-marker">Mile 3</div>
+                        </div>
+                        
+                        <div class="roadmap-item">
+                            <div class="road-sign">Leadership Phase</div>
+                            <div class="waypoint-marker" data-step="4"></div>
+                            <div class="milestone-card">
+                                <div class="milestone-year">2031-2033</div>
+                                <h3 class="milestone-title">Sustainable Leadership</h3>
+                                <p class="milestone-description">
+                                    Leading in sustainability while maintaining academic and research excellence.
+                                </p>
+                                <ul class="milestone-features">
+                                    <li>Carbon-neutral campus</li>
+                                    <li>Green technology</li>
+                                    <li>Innovation programs</li>
+                                    <li>Environmental leadership</li>
+                                </ul>
+                            </div>
+                            <div class="mile-marker">Mile 4</div>
+                        </div>
+                        
+                        <div class="roadmap-item">
+                            <div class="road-sign">Destination 2035</div>
+                            <div class="waypoint-marker" data-step="5"></div>
+                            <div class="milestone-card">
+                                <div class="milestone-year">2034-2035</div>
+                                <h3 class="milestone-title">World-Class Institution</h3>
+                                <p class="milestone-description">
+                                    Reaching our ultimate destination as a globally recognized institution.
+                                </p>
+                                <ul class="milestone-features">
+                                    <li>Top 10 global ranking</li>
+                                    <li>100K+ alumni network</li>
+                                    <li>Global impact</li>
+                                    <li>Educational leadership</li>
+                                </ul>
+                            </div>
+                            <div class="mile-marker">Destination</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination Marker -->
+                    <div class="destination-marker">
+                        <i class="fas fa-flag-checkered"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision Pillars -->
+        <section id="pillars" class="vision-pillars">
+            <div class="pillars-container">
+                <div class="fade-in">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-columns"></i> Pillars of Excellence
+                    </h2>
+                    <p style="font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto;">
+                        Four fundamental pillars that will drive our transformation and guide our journey to excellence
+                    </p>
+                </div>
+                
+                <div class="pillars-grid">
+                    <div class="pillar-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="pillar-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="pillar-title">Academic Excellence</h3>
+                        <p>World-class curriculum, innovative teaching methodologies, and cutting-edge research that prepares students for future challenges.</p>
+                    </div>
+                    
+                    <div class="pillar-card fade-in" style="animation-delay: 0.4s;">
+                        <div class="pillar-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="pillar-title">Innovation & Research</h3>
+                        <p>Fostering a culture of innovation, breakthrough research, and technological advancement that impacts society globally.</p>
+                    </div>
+                    
+                    <div class="pillar-card fade-in" style="animation-delay: 0.6s;">
+                        <div class="pillar-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3 class="pillar-title">Global Impact</h3>
+                        <p>Creating solutions for global challenges and building international partnerships that extend our reach worldwide.</p>
+                    </div>
+                    
+                    <div class="pillar-card fade-in" style="animation-delay: 0.8s;">
+                        <div class="pillar-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="pillar-title">Sustainability</h3>
+                        <p>Leading environmental consciousness and sustainable practices while maintaining economic viability and social responsibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Statistics -->
+        <section id="stats" class="impact-stats">
+            <div class="stats-container">
+                <div class="fade-in">
+                    <h2 style="font-size: 2.5rem; color: #2d3748; margin-bottom: 20px;">
+                        <i class="fas fa-chart-line"></i> Vision 2035 Targets
+                    </h2>
+                    <p style="font-size: 1.2rem; color: #4a5568; max-width: 600px; margin: 0 auto;">
+                        Ambitious yet achievable targets that will mark our success in transforming education
+                    </p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="stat-numberr">Top 10</div>
+                        <div class="stat-label">Global University Ranking</div>
+                    </div>
+                    
+                    <div class="stat-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="stat-numberr">100K+</div>
+                        <div class="stat-label">Global Alumni Network</div>
+                    </div>
+                    
+                    <div class="stat-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="stat-numberr">500+</div>
+                        <div class="stat-label">Research Publications</div>
+                    </div>
+                    
+                    <div class="stat-card fade-in" style="animation-delay: 0.4s;">
+                        <div class="stat-numberr">100%</div>
+                        <div class="stat-label">Graduate Employability</div>
+                    </div>
+                    
+                    <div class="stat-card fade-in" style="animation-delay: 0.5s;">
+                        <div class="stat-numberr">50+</div>
+                        <div class="stat-label">Industry Partnerships</div>
+                    </div>
+                    
+                    <div class="stat-card fade-in" style="animation-delay: 0.6s;">
+                        <div class="stat-numberr">Zero</div>
+                        <div class="stat-label">Carbon Footprint</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="social-media">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <p>&copy; 2025 KSREI Alumni Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

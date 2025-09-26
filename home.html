@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Portal | KSREI Alumni Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="script.js"></script>
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Alumni Data -->
+    <script src="alumni-data.js"></script>
+    <!-- Alumni Map JavaScript -->
+    <script src="map.js"></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.png" alt="College Logo" class="logo-img">
+            </div>
+            <h1>KSREI Alumni Portal</h1>
+            <div class="auth-buttons">
+                <a href="login.html" class="bt-login">Login</a>
+                <a href="register.html" class="bt-register">Register</a>
+            </div>
+        </div>
+    </header>
+    <header class="main-nav">
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="about.html" class="dropdown-toggle">About Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="welcome.html"><i class="fas fa-hand-paper"></i> Welcome</a></li>
+                        <li><a href="aim-objective.html"><i class="fas fa-bullseye"></i> Aim/Objective</a></li>
+                        <li><a href="vision.html"><i class="fas fa-eye"></i> Vision</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="alumni.html" class="dropdown-toggle">Alumni <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="mentor.html"><i class="fas fa-chalkboard-teacher"></i> Mentor</a></li>
+                        <li><a href="guest-lecture.html"><i class="fas fa-microphone"></i> Guest Lecture</a></li>
+                        <li><a href="volunteer.html"><i class="fas fa-hands-helping"></i> Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="reunion.html">Reunion</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Image Slider Section -->
+        <section class="slider-container">
+            <div class="slider-wrapper">
+                <!-- Slide 1 -->
+                <div class="slide">
+                    <img src="2.jpg" alt="Welcome Alumni">
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <img src="1.webp" alt="Annual Reunion Event">
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <img src="3.webp" alt="Photo of the college campus">
+                </div>
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <img src="4.jpg" alt="Alumni networking event">
+                </div>
+            </div>
+            <!-- Slider Navigation Buttons -->
+            <button class="slider-btn prev-btn">&#10094;</button>
+            <button class="slider-btn next-btn">&#10095;</button>
+        </section>
+
+        <!-- Other content can go here -->
+        <section class="welcome-message">
+            <h2>Reconnect and Rediscover</h2>
+            <p>Welcome back! This portal is your gateway to staying connected with classmates, sharing memories, and discovering upcoming events and reunions. Explore what's new and relive the moments that shaped you.</p>
+        </section>
+
+        <!-- Institution Information Section -->
+        <section class="institution-section">
+            <div class="institution-container">
+                <div class="institution-header">
+                    <p class="institution-subtitle">KSREI - Excellence in Education Since Inception</p>
+                </div>
+
+                <div class="institution-content">
+                    <!-- Two Column Layout: Info Cards Left, Gallery Right -->
+                    <div class="institution-layout">
+                        <!-- Left Column: Institution Details -->
+                        <div class="institution-left">
+                            <div class="institution-info">
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h3>Established</h3>
+                                        <p>Founded with vision to provide quality education</p>
+                                        <span class="highlight">Excellence in Education</span>
+                                    </div>
+                                </div>
+
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h3>Alumni Network</h3>
+                                        <p>Proud network of successful graduates</p>
+                                        <span class="highlight">23,000+ Alumni</span>
+                                    </div>
+                                </div>
+
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h3>Achievements</h3>
+                                        <p>Recognized for academic excellence</p>
+                                        <span class="highlight">Multiple Awards</span>
+                                    </div>
+                                </div>
+
+                                <div class="info-card">
+                                    <div class="info-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h3>Global Reach</h3>
+                                        <p>Alumni across the world</p>
+                                        <span class="highlight">50+ Countries</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Institution Photos Gallery -->
+                        <div class="institution-right">
+                            <div class="institution-gallery">
+                                <div class="gallery-header">
+                                    <h3><i class="fas fa-camera"></i> Campus Highlights</h3>
+                                    <p class="gallery-subtitle">Explore our beautiful campus and facilities</p>
+                                </div>
+                                
+                                <div class="photo-grid-restructured">
+                                    <!-- Featured Main Photo -->
+                                    <div class="featured-photo">
+                                        <img src="campus.jpg" alt="Main Campus Building">
+                                        <div class="photo-overlay">
+                                            <h4>Main Campus</h4>
+                                            <p>Our iconic campus building</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Secondary Photos Grid -->
+                                    <div class="secondary-photos">
+                                        <div class="photo-item">
+                                            <img src="1.webp" alt="Academic Block">
+                                            <div class="photo-overlay">
+                                                <h5>Academic Excellence</h5>
+                                                <p>State-of-the-art facilities</p>
+                                            </div>
+                                        </div>
+                                        <div class="photo-item">
+                                            <img src="2.jpg" alt="Student Life">
+                                            <div class="photo-overlay">
+                                                <h5>Student Life</h5>
+                                                <p>Vibrant campus culture</p>
+                                            </div>
+                                        </div>
+                                        <div class="photo-item">
+                                            <img src="3.webp" alt="Innovation Hub">
+                                            <div class="photo-overlay">
+                                                <h5>Innovation Hub</h5>
+                                                <p>Research & Development</p>
+                                            </div>
+                                        </div>
+                                        <div class="photo-item">
+                                            <img src="4.jpg" alt="Alumni Events">
+                                            <div class="photo-overlay">
+                                                <h5>Alumni Events</h5>
+                                                <p>Reunions & Networking</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="gallery-footer">
+                                    <a href="gallery.html" class="view-more-btn">
+                                        <i class="fas fa-images"></i> View More Photos
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alumni Explorer Map Section -->
+        <section class="alumni-map-section">
+            <h2>Alumni Explorer Map</h2>
+            <p>Around the World Our Alumni - Discover where our graduates are and connect with fellow alumni in your area.</p>
+            
+            <!-- Around The World Map Container -->
+            <div class="world-map-container">
+                <div class="content-overlay">
+                    <h2>Around The World</h2>
+
+                    <div class="locations">
+                        <!-- Coimbatore -->
+                        <div class="location" id="coimbatore">
+                            <i class="fas fa-city icon"></i>
+                            <div class="location-info">
+                                <span class="city-name">Coimbatore</span>
+                                <span class="alumni-count">14,014 alumni</span>
+                            </div>
+                        </div>
+
+                        <!-- Chennai -->
+                        <div class="location" id="chennai" >
+                            <i class="fas fa-city icon"></i>
+                            <div class="location-info">
+                                <span class="city-name">Chennai</span>
+                                <span class="alumni-count">5,465 alumni</span>
+                            </div>
+                        </div>
+
+                            <div class="location" id="coimbatore">
+                            <i class="fas fa-city icon"></i>
+                            <div class="location-info">
+                                <span class="city-name">Bengaluru</span>
+                                <span class="alumni-count">3,312 alumni</span>
+                            </div>
+                        </div>
+                    </div>
+
+                        <!-- Bengaluru -->
+                        <div class="location" id="bengaluru">
+                            <i class="fas fa-city icon"></i>
+                            <div class="location-info">
+                                <span class="city-name">Bengaluru</span>
+                                <span class="alumni-count">3,312 alumni</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    <button class="world-map-button" onclick="exploreMap()">Explore on map</button>
+                </div>
+            </div>
+            
+            <div class="map-legend">
+                <h4>Legend</h4>
+                <div class="legend-item">
+                    <span class="legend-marker college"></span>
+                    <span>College Campus</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-marker alumni"></span>
+                    <span>Alumni Locations</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-marker major-hubs"></span>
+                    <span>Major Alumni Hubs</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="social-media">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+        <p>&copy; 2025 KSREI Alumni Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

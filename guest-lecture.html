@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest Lectures | KSREI Alumni Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.png" alt="College Logo" class="logo-img">
+            </div>
+            <h1>KSREI Alumni Portal</h1>
+            <div class="auth-buttons">
+                <a href="login.html" class="bt-login">Login</a>
+                <a href="register.html" class="bt-register">Register</a>
+            </div>
+        </div>
+    </header>
+    <header class="main-nav">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="about.html" class="dropdown-toggle">About Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="welcome.html"><i class="fas fa-hand-paper"></i> Welcome</a></li>
+                        <li><a href="aim-objective.html"><i class="fas fa-bullseye"></i> Aim/Objective</a></li>
+                        <li><a href="vision.html"><i class="fas fa-eye"></i> Vision</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="alumni.html" class="dropdown-toggle active">Alumni <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="mentor.html"><i class="fas fa-chalkboard-teacher"></i> Mentor</a></li>
+                        <li><a href="guest-lecture.html" class="active"><i class="fas fa-microphone"></i> Guest Lecture</a></li>
+                        <li><a href="volunteer.html"><i class="fas fa-hands-helping"></i> Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="reunion.html">Reunion</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Enhanced Page Header -->
+        <section class="page-header enhanced">
+            <div class="header-content">
+                <div class="header-text">
+                    <h1><i class="fas fa-microphone"></i> Guest Lectures</h1>
+                    <p>Inspiring talks and knowledge sharing sessions by our accomplished alumni experts</p>
+                    <div class="header-stats">
+                        <div class="stat-item">
+                            <span class="stat-numberr">25+</span>
+                            <span class="stat-label">Sessions per Year</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-numberr">500+</span>
+                            <span class="stat-label">Students Benefited</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-numberr">50+</span>
+                            <span class="stat-label">Expert Speakers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-image">
+                    <img src="campus.jpg" alt="Guest Lectures" class="lecture-hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter and Search Section -->
+        <section class="lecture-filters">
+            <div class="filter-container">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All Lectures</button>
+                    <button class="filter-tab" data-filter="upcoming">Upcoming</button>
+                    <button class="filter-tab" data-filter="past">Past Sessions</button>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="Search lectures, speakers, topics...">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Upcoming Lecture -->
+        <section class="featured-lecture">
+            <div class="featured-content">
+                <div class="featured-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Featured Next</span>
+                </div>
+                <div class="featured-info">
+                    <div class="speaker-avatar">
+                        <img src="1.webp" alt="Emma Thompson" class="speaker-img">
+                    </div>
+                    <div class="lecture-details">
+                        <h2>Future of Artificial Intelligence</h2>
+                        <p class="speaker-name">by Emma Thompson</p>
+                        <p class="speaker-title">AI Research Engineer at OpenAI</p>
+                        <div class="lecture-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>February 15, 2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>3:00 PM - 4:30 PM</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Auditorium Hall / Online</span>
+                            </div>
+                        </div>
+                        <div class="lecture-description">
+                            <p>Explore the cutting-edge developments in AI technology and discover how artificial intelligence is reshaping industries worldwide. Learn about career opportunities and the future landscape of AI innovation.</p>
+                        </div>
+                        <div class="featured-actions">
+                            <button class="btn-primary-large">
+                                <i class="fas fa-calendar-plus"></i>
+                                Register Now
+                            </button>
+                            <button class="btn-secondary-outline">
+                                <i class="fas fa-bell"></i>
+                                Set Reminder
+                            </button>
+                            <button class="btn-secondary-outline">
+                                <i class="fas fa-share"></i>
+                                Share
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lecture Grid Section -->
+        <section class="lectures-section">
+            <div class="section-header">
+                <h2><i class="fas fa-calendar-alt"></i> All Lectures</h2>
+                <p>Browse through our comprehensive collection of expert sessions</p>
+            </div>
+
+            <div class="lecture-grid enhanced">
+                <!-- Upcoming Lecture Card -->
+                <div class="lecture-card upcoming enhanced" data-category="upcoming">
+                    <div class="card-header">
+                        <div class="lecture-date">
+                            <span class="month">MAR</span>
+                            <span class="day">02</span>
+                            <span class="year">2025</span>
+                        </div>
+                        <div class="lecture-status">
+                            <span class="status-badge upcoming">Upcoming</span>
+                        </div>
+                    </div>
+                    <div class="speaker-section">
+                        <div class="speaker-avatar small">
+                            <img src="2.jpg" alt="Arun Patel" class="speaker-img">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>Sustainable Engineering Solutions</h3>
+                            <p class="speaker-name">Arun Patel</p>
+                            <p class="speaker-company">Automotive Engineer at BMW</p>
+                        </div>
+                    </div>
+                    <div class="lecture-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>2:00 PM - 3:30 PM</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Engineering Block / Virtual</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>150+ Registered</span>
+                        </div>
+                    </div>
+                    <div class="lecture-topics">
+                        <span class="topic-tag">Sustainability</span>
+                        <span class="topic-tag">Automotive</span>
+                        <span class="topic-tag">Innovation</span>
+                    </div>
+                    <div class="lecture-actions">
+                        <button class="btn-register">
+                            <i class="fas fa-calendar-plus"></i>
+                            Register
+                        </button>
+                        <button class="btn-remind">
+                            <i class="fas fa-bell"></i>
+                            Remind Me
+                        </button>
+                        <button class="btn-share">
+                            <i class="fas fa-share"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Past Lecture Card -->
+                <div class="lecture-card past enhanced" data-category="past">
+                    <div class="card-header">
+                        <div class="lecture-date">
+                            <span class="month">JAN</span>
+                            <span class="day">20</span>
+                            <span class="year">2025</span>
+                        </div>
+                        <div class="lecture-status">
+                            <span class="status-badge past">Completed</span>
+                        </div>
+                    </div>
+                    <div class="speaker-section">
+                        <div class="speaker-avatar small">
+                            <img src="3.webp" alt="Vikram Roy" class="speaker-img">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>Entrepreneurship in the Digital Age</h3>
+                            <p class="speaker-name">Vikram Roy</p>
+                            <p class="speaker-company">Data Scientist at Uber</p>
+                        </div>
+                    </div>
+                    <div class="lecture-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>4:00 PM - 5:30 PM</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Innovation Center</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-eye"></i>
+                            <span>2.5K Views</span>
+                        </div>
+                    </div>
+                    <div class="lecture-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-text">4.9/5 (120 reviews)</span>
+                    </div>
+                    <div class="lecture-topics">
+                        <span class="topic-tag">Entrepreneurship</span>
+                        <span class="topic-tag">Digital</span>
+                        <span class="topic-tag">Startup</span>
+                    </div>
+                    <div class="lecture-actions">
+                        <button class="btn-watch">
+                            <i class="fas fa-play"></i>
+                            Watch Recording
+                        </button>
+                        <button class="btn-download">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </button>
+                        <button class="btn-share">
+                            <i class="fas fa-share"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Another Past Lecture Card -->
+                <div class="lecture-card past enhanced" data-category="past">
+                    <div class="card-header">
+                        <div class="lecture-date">
+                            <span class="month">DEC</span>
+                            <span class="day">15</span>
+                            <span class="year">2024</span>
+                        </div>
+                        <div class="lecture-status">
+                            <span class="status-badge past">Completed</span>
+                        </div>
+                    </div>
+                    <div class="speaker-section">
+                        <div class="speaker-avatar small">
+                            <img src="4.jpg" alt="Nikhil Sharma" class="speaker-img">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>Global Career Opportunities</h3>
+                            <p class="speaker-name">Nikhil Sharma</p>
+                            <p class="speaker-company">Blockchain Developer at Revolut</p>
+                        </div>
+                    </div>
+                    <div class="lecture-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>3:30 PM - 5:00 PM</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Career Center</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-eye"></i>
+                            <span>1.8K Views</span>
+                        </div>
+                    </div>
+                    <div class="lecture-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-text">4.7/5 (95 reviews)</span>
+                    </div>
+                    <div class="lecture-topics">
+                        <span class="topic-tag">Career</span>
+                        <span class="topic-tag">Blockchain</span>
+                        <span class="topic-tag">Global</span>
+                    </div>
+                    <div class="lecture-actions">
+                        <button class="btn-watch">
+                            <i class="fas fa-play"></i>
+                            Watch Recording
+                        </button>
+                        <button class="btn-download">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </button>
+                        <button class="btn-share">
+                            <i class="fas fa-share"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- More lectures placeholder -->
+                <div class="load-more-card">
+                    <div class="load-more-content">
+                        <i class="fas fa-plus-circle"></i>
+                        <h3>View More Lectures</h3>
+                        <p>Explore our complete archive of guest lectures</p>
+                        <button class="btn-secondary">Load More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Speaker Testimonials -->
+        <section class="speaker-testimonials">
+            <div class="testimonials-header">
+                <h2><i class="fas fa-quote-left"></i> What Our Speakers Say</h2>
+                <p>Hear from alumni who have shared their expertise</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Speaking at my alma mater was incredibly rewarding. The students' enthusiasm and insightful questions reminded me why education is so important."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="1.webp" alt="Emma Thompson" class="author-img">
+                        <div class="author-info">
+                            <h4>Emma Thompson</h4>
+                            <p>AI Research Engineer, OpenAI</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The guest lecture program provides an excellent platform to give back to the community and inspire future engineers."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="2.jpg" alt="Arun Patel" class="author-img">
+                        <div class="author-info">
+                            <h4>Arun Patel</h4>
+                            <p>Automotive Engineer, BMW</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Speaker CTA -->
+        <section class="speaker-cta enhanced">
+            <div class="cta-background">
+                <div class="cta-content">
+                    <div class="cta-text">
+                        <h2><i class="fas fa-microphone-alt"></i> Share Your Expertise</h2>
+                        <p>Have valuable insights to share? Join our distinguished panel of guest lecturers and inspire the next generation of engineers and innovators.</p>
+                        <div class="cta-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-users"></i>
+                                <span>Reach 200+ students per session</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-video"></i>
+                                <span>Hybrid delivery options available</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Speaker appreciation certificate</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cta-actions">
+                        <button class="btn-primary-large">
+                            <i class="fas fa-plus"></i>
+                            Propose a Lecture
+                        </button>
+                        <button class="btn-secondary-outline">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="social-media">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+        <p>&copy; 2025 KSREI Alumni Portal. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Guest Lecture Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const lectureCards = document.querySelectorAll('.lecture-card');
+            
+            // Add click event listeners to filter tabs
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Remove active class from all tabs
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    
+                    // Add active class to clicked tab
+                    this.classList.add('active');
+                    
+                    // Filter lecture cards
+                    lectureCards.forEach(card => {
+                        if (filter === 'all') {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeIn 0.5s ease';
+                        } else {
+                            const cardFilter = card.getAttribute('data-category');
+                            if (cardFilter === filter) {
+                                card.style.display = 'block';
+                                card.style.animation = 'fadeIn 0.5s ease';
+                            } else {
+                                card.style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+            
+            // Search functionality
+            const searchInput = document.querySelector('.search-box input');
+            if (searchInput) {
+                searchInput.addEventListener('input', function() {
+                    const searchTerm = this.value.toLowerCase();
+                    
+                    lectureCards.forEach(card => {
+                        // Get the actual text content from the card structure
+                        const titleElement = card.querySelector('.speaker-info h3');
+                        const speakerElement = card.querySelector('.speaker-name');
+                        const companyElement = card.querySelector('.speaker-company');
+                        const topicElements = card.querySelectorAll('.topic-tag');
+                        
+                        // Extract text content safely
+                        const title = titleElement ? titleElement.textContent.toLowerCase() : '';
+                        const speaker = speakerElement ? speakerElement.textContent.toLowerCase() : '';
+                        const company = companyElement ? companyElement.textContent.toLowerCase() : '';
+                        
+                        // Get all topic tags text
+                        let topics = '';
+                        topicElements.forEach(tag => {
+                            topics += tag.textContent.toLowerCase() + ' ';
+                        });
+                        
+                        // Search in title, speaker, company, or topics
+                        if (title.includes(searchTerm) || 
+                            speaker.includes(searchTerm) || 
+                            company.includes(searchTerm) || 
+                            topics.includes(searchTerm)) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeIn 0.5s ease';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

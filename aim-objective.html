@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aim & Objective | Alumni Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        /* Enhanced Hero Section */
+        .aim-hero-enhanced {
+            position: relative;
+            background: linear-gradient(135deg, #ffffff 0%, #ffffff 50%, #ffffff 100%);
+            overflow: hidden;
+            padding: 60px 0;
+            margin-bottom: 3rem;
+        }
+
+        .floating-shapes {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape-1 {
+            width: 60px;
+            height: 60px;
+            top: 15%;
+            left: 8%;
+            animation-delay: 0s;
+        }
+
+        .shape-2 {
+            width: 80px;
+            height: 80px;
+            top: 65%;
+            right: 12%;
+            animation-delay: 2s;
+        }
+
+        .shape-3 {
+            width: 50px;
+            height: 50px;
+            top: 35%;
+            left: 75%;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(180deg); }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 16px;
+            border-radius: 25px;
+            color: rgb(5, 5, 5);
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-title-animated {
+            font-size: 3.5em;
+            color: rgb(1, 1, 1);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .pulse-icon {
+            animation: pulse 2s infinite;
+        }
+
+        .welcome-subtitle.enhanced {
+            font-size: 1.3em;
+            color: rgba(44, 42, 42, 0.9);
+            margin-bottom: 30px;
+        }
+
+        .welcome-summary.enhanced {
+            background: transparent;
+            padding: 0;
+            border-radius: 0;
+            backdrop-filter: none;
+            border: none;
+        }
+
+        .mission-title {
+            color: white;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .mission-description {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .welcome-highlights.enhanced {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .highlight-item.animated {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: transparent;
+            padding: 12px 20px;
+            border-radius: 25px;
+            color: rgb(67, 66, 63);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .highlight-item.animated:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .highlight-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2em;
+        }
+
+        .welcome-cta-buttons.enhanced {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary-enhanced, .btn-secondary-enhanced {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .btn-primary-enhanced {
+            background: linear-gradient(45deg, #800020, #A0002A);
+            color: white;
+            box-shadow: 0 4px 15px rgba(128, 0, 32, 0.4);
+        }
+
+        .btn-secondary-enhanced {
+            background: linear-gradient(45deg, #800020, #A0002A);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            backdrop-filter: none;
+        }
+
+        .btn-glow {
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-primary-enhanced:hover .btn-glow {
+            left: 100%;
+        }
+
+        .btn-primary-enhanced:hover, .btn-secondary-enhanced:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .welcome-hero-image.enhanced {
+            position: relative;
+        }
+
+        .image-container {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .campus-image {
+            width: 430px;
+            height: 600px;
+            transition: transform 0.3s ease;
+        }
+
+        .image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .image-container:hover .image-overlay {
+            opacity: 1;
+        }
+
+        .image-container:hover .campus-image {
+            transform: scale(1.05);
+        }
+
+        .overlay-content {
+            text-align: center;
+            color: white;
+        }
+
+        .play-btn {
+            font-size: 4em;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .image-decorations {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100px;
+            height: 100px;
+        }
+
+        .decoration {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .decoration-1 {
+            width: 60px;
+            height: 60px;
+            top: 0;
+            right: 0;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .decoration-2 {
+            width: 40px;
+            height: 40px;
+            bottom: 0;
+            left: 0;
+            animation: float 4s ease-in-out infinite reverse;
+        }
+
+        /* Interactive Objectives Section */
+        .objectives-interactive {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(45deg, #ffffff, #ffffff);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            color: #333;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .section-subtitle {
+            font-size: 1.1em;
+            color: #666;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .objectives-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .objective-card.modern {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .objective-card.modern:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .icon-wrapper {
+            position: relative;
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: linear-gradient(45deg, #800020, #A0002A);
+            color: white;
+            font-size: 1.4em;
+        }
+
+        .icon-bg {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            width: 18px;
+            height: 18px;
+            background: rgba(128, 0, 32, 0.3);
+            border-radius: 50%;
+            animation: ping 2s infinite;
+        }
+
+        @keyframes ping {
+            0% { transform: scale(1); opacity: 1; }
+            75%, 100% { transform: scale(1.5); opacity: 0; }
+        }
+
+        .card-number {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #800020;
+            opacity: 0.3;
+        }
+
+        .card-content h3 {
+            color: #333;
+            font-size: 1.4em;
+            margin-bottom: 8px;
+        }
+
+        .card-content p {
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            font-size: 0.95em;
+        }
+
+        .features-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .feature-tag {
+            background: rgba(128, 0, 32, 0.1);
+            color: #800020;
+            padding: 4px 10px;
+            border-radius: 12px;
+            border-color: #800020;
+            font-size: 0.8em;
+            border: 1px solid rgba(128, 0, 32, 0.2);
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: center;
+        }
+
+        .progress-ring {
+            position: relative;
+            width: 40px;
+            height: 40px;
+        }
+
+        .progress-ring svg {
+            width: 40px;
+            height: 40px;
+            transform: rotate(-90deg);
+        }
+
+        .progress-ring span {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 0.8em;
+            font-weight: bold;
+            color: #800020;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title-animated {
+                font-size: 2.5em;
+            }
+            
+            .section-title {
+                font-size: 2.2em;
+            }
+            
+            .metrics-title {
+                font-size: 2.2em;
+            }
+            
+            .welcome-cta-buttons.enhanced {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .welcome-highlights.enhanced {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.png" alt="College Logo" class="logo-img">
+            </div>
+            <h1>KSREI Alumni Portal</h1>
+            <div class="auth-buttons">
+                <a href="login.html" class="bt-login">Login</a>
+                <a href="register.html" class="bt-register">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <header class="main-nav">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="about.html" class="dropdown-toggle active">About Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="welcome.html"><i class="fas fa-hand-paper"></i> Welcome</a></li>
+                        <li><a href="aim-objective.html" class="active"><i class="fas fa-bullseye"></i> Aim/Objective</a></li>
+                        <li><a href="vision.html"><i class="fas fa-eye"></i> Vision</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="alumni.html" class="dropdown-toggle">Alumni <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="mentor.html"><i class="fas fa-chalkboard-teacher"></i> Mentor</a></li>
+                        <li><a href="guest-lecture.html"><i class="fas fa-microphone"></i> Guest Lecture</a></li>
+                        <li><a href="volunteer.html"><i class="fas fa-hands-helping"></i> Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="reunion.html">Reunion</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Enhanced Hero Section with Gradient Background -->
+        <section class="aim-hero-enhanced">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            <div class="welcome-hero-container">
+                <!-- Left Side - Aim & Objective Content -->
+                <div class="welcome-hero-content">
+                    
+                    <h1 class="hero-title-animated">
+                        <i class="fas fa-bullseye pulse-icon"></i> 
+                        Our Aim & Objectives
+                    </h1>
+                    <p class="welcome-subtitle enhanced">Guiding principles that shape our educational excellence and alumni success</p>
+                    
+                    <div class="welcome-summary enhanced">
+                        <h2 class="mission-title">Our Mission & Purpose</h2>
+                        <p class="mission-description">Our institution is committed to providing transformative education that empowers students to become ethical leaders, innovative thinkers, and responsible global citizens. We strive to create an environment where academic excellence meets practical application, fostering lifelong learning and meaningful contributions to society.</p>
+                        
+                        <div class="welcome-highlights enhanced">
+                            <div class="highlight-item animated" data-aos="fade-up" data-aos-delay="100">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <span>Academic Excellence</span>
+                            </div>
+                            <div class="highlight-item animated" data-aos="fade-up" data-aos-delay="200">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <span>Innovation & Research</span>
+                            </div>
+                            <div class="highlight-item animated" data-aos="fade-up" data-aos-delay="300">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <span>Character Development</span>
+                            </div>
+                        </div>
+                        
+                        <div class="welcome-cta-buttons enhanced">
+                            <a href="vision.html" class="btn-primary-enhanced">
+                                <i class="fas fa-eye"></i> 
+                                <span>Our Vision</span>
+                                <div class="btn-glow"></div>
+                            </a>
+                            <a href="contact.html" class="btn-secondary-enhanced">
+                                <i class="fas fa-envelope"></i> 
+                                <span>Get in Touch</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side - Enhanced Image -->
+                <div class="welcome-hero-image enhanced">
+                    <div class="image-container">
+                        <img src="campus.jpg" alt="College Campus" class="campus-image">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-play-circle play-btn"></i>
+                                <p>Virtual Campus Tour</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-decorations">
+                        <div class="decoration decoration-1"></div>
+                        <div class="decoration decoration-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Core Objectives -->
+        <section class="objectives-interactive">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-rocket"></i>
+                    <span>Our Foundation</span>
+                </div>
+                <h2 class="section-title">
+                    <i class="fas fa-target"></i> Core Objectives
+                </h2>
+                <p class="section-subtitle">Building tomorrow's leaders through comprehensive education</p>
+            </div>
+            
+            <div class="objectives-grid">
+                <div class="objective-card modern" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-header">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-book"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-number">01</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Quality Education</h3>
+                        <p>Industry-relevant curriculum and modern teaching methods</p>
+                        <div class="features-list">
+                            <span class="feature-tag">📚 Modern Curriculum</span>
+                            <span class="feature-tag">👨‍🏫 Expert Faculty</span>
+                            <span class="feature-tag">🔬 Practical Learning</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="progress-ring">
+                            <svg>
+                                <circle cx="20" cy="20" r="16" stroke="#e6e6e6" stroke-width="3" fill="none"/>
+                                <circle cx="20" cy="20" r="16" stroke="#800020" stroke-width="3" fill="none" 
+                                        stroke-dasharray="100" stroke-dashoffset="15"/>
+                            </svg>
+                            <span>85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="objective-card modern" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-header">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-flask"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-number">02</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Research & Innovation</h3>
+                        <p>State-of-the-art facilities and innovation incubators</p>
+                        <div class="features-list">
+                            <span class="feature-tag">🔬 Research Labs</span>
+                            <span class="feature-tag">💡 Innovation Hub</span>
+                            <span class="feature-tag">📊 Data Analytics</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="progress-ring">
+                            <svg>
+                                <circle cx="20" cy="20" r="16" stroke="#e6e6e6" stroke-width="3" fill="none"/>
+                                <circle cx="20" cy="20" r="16" stroke="#800020" stroke-width="3" fill="none" 
+                                        stroke-dasharray="100" stroke-dashoffset="22"/>
+                            </svg>
+                            <span>78%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="objective-card modern" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card-header">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-handshake"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-number">03</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Industry Partnership</h3>
+                        <p>Strong alumni networks and social responsibility</p>
+                        <div class="features-list">
+                            <span class="feature-tag">🤝 Corporate Ties</span>
+                            <span class="feature-tag">🌐 Global Network</span>
+                            <span class="feature-tag">💼 Internships</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="progress-ring">
+                            <svg>
+                                <circle cx="20" cy="20" r="16" stroke="#e6e6e6" stroke-width="3" fill="none"/>
+                                <circle cx="20" cy="20" r="16" stroke="#800020" stroke-width="3" fill="none" 
+                                        stroke-dasharray="100" stroke-dashoffset="10"/>
+                            </svg>
+                            <span>90%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="objective-card modern" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="card-header">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-trophy"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-number">04</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Character Building</h3>
+                        <p>Developing ethical leaders with strong values</p>
+                        <div class="features-list">
+                            <span class="feature-tag">👑 Leadership</span>
+                            <span class="feature-tag">⚖️ Ethics</span>
+                            <span class="feature-tag">🎯 Values</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="progress-ring">
+                            <svg>
+                                <circle cx="20" cy="20" r="16" stroke="#e6e6e6" stroke-width="3" fill="none"/>
+                                <circle cx="20" cy="20" r="16" stroke="#800020" stroke-width="3" fill="none" 
+                                        stroke-dasharray="100" stroke-dashoffset="7"/>
+                            </svg>
+                            <span>93%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+   </main>
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.metric-number[data-count]');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-count'));
+                let current = 0;
+                const increment = target / 50;
+                
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.ceil(current);
+                        setTimeout(updateCounter, 30);
+                    } else {
+                        counter.textContent = target + (target === 95 ? '%' : target === 15000 ? '+' : target === 250 ? '+' : target === 500 ? '+' : '%');
+                    }
+                };
+                
+                updateCounter();
+            });
+        }
+
+        // Intersection Observer for counter animation
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe the metrics section
+        document.addEventListener('DOMContentLoaded', () => {
+            const metricsSection = document.querySelector('.achievement-metrics');
+            if (metricsSection) {
+                observer.observe(metricsSection);
+            }
+
+            // Add hover effects to objective cards
+            const objectiveCards = document.querySelectorAll('.objective-card.modern');
+            objectiveCards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.transform = 'translateY(-15px) rotateY(5deg)';
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'translateY(0) rotateY(0deg)';
+                });
+            });
+
+            // Add ripple effect to buttons
+            const buttons = document.querySelectorAll('.btn-primary-enhanced, .btn-secondary-enhanced');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    const ripple = document.createElement('span');
+                    const rect = this.getBoundingClientRect();
+                    const size = Math.max(rect.width, rect.height);
+                    const x = e.clientX - rect.left - size / 2;
+                    const y = e.clientY - rect.top - size / 2;
+                    
+                    ripple.style.width = ripple.style.height = size + 'px';
+                    ripple.style.left = x + 'px';
+                    ripple.style.top = y + 'px';
+                    ripple.classList.add('ripple');
+                    
+                    this.appendChild(ripple);
+                    
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                });
+            });
+
+            // Parallax effect for floating shapes
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                const shapes = document.querySelectorAll('.shape');
+                
+                shapes.forEach((shape, index) => {
+                    const speed = 0.5 + (index * 0.2);
+                    shape.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.1}deg)`;
+                });
+            });
+
+            // Typewriter effect for hero title
+            const heroTitle = document.querySelector('.hero-title-animated');
+            const originalText = heroTitle.innerHTML;
+            heroTitle.innerHTML = '<i class="fas fa-bullseye pulse-icon"></i> ';
+            
+            const textToType = 'Our Aim & Objectives';
+            let i = 0;
+            
+            function typeWriter() {
+                if (i < textToType.length) {
+                    heroTitle.innerHTML += textToType.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, 100);
+                }
+            }
+            
+            setTimeout(typeWriter, 1000);
+
+            // Progressive circle animation
+            const progressCircles = document.querySelectorAll('.progress-ring circle:last-child');
+            progressCircles.forEach(circle => {
+                const dashArray = circle.getAttribute('stroke-dasharray');
+                const dashOffset = circle.getAttribute('stroke-dashoffset');
+                
+                circle.style.strokeDashoffset = dashArray;
+                
+                setTimeout(() => {
+                    circle.style.transition = 'stroke-dashoffset 2s ease-in-out';
+                    circle.style.strokeDashoffset = dashOffset;
+                }, 500);
+            });
+        });
+
+        // Add CSS for ripple effect
+        const style = document.createElement('style');
+        style.textContent = `
+            .ripple {
+                position: absolute;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.6);
+                transform: scale(0);
+                animation: ripple-animation 0.6s linear;
+                pointer-events: none;
+            }
+
+            @keyframes ripple-animation {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="social-media">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+        <p>&copy; 2025 KSREI Alumni Portal. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+

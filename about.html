@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | KSREI Alumni Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        function visitWebsite(url) {
+            window.open(url, '_blank');
+        }
+    </script>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.png" alt="College Logo" class="logo-img">
+            </div>
+            <h1>KSREI Alumni Portal</h1>
+            <div class="auth-buttons">
+                <a href="login.html" class="bt-login">Login</a>
+                <a href="register.html" class="bt-register">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <header class="main-nav">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="about.html" class="dropdown-toggle active">About Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="welcome.html"><i class="fas fa-hand-paper"></i> Welcome</a></li>
+                        <li><a href="aim-objective.html"><i class="fas fa-bullseye"></i> Aim/Objective</a></li>
+                        <li><a href="vision.html"><i class="fas fa-eye"></i> Vision</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="alumni.html" class="dropdown-toggle">Alumni <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="mentor.html"><i class="fas fa-chalkboard-teacher"></i> Mentor</a></li>
+                        <li><a href="guest-lecture.html"><i class="fas fa-microphone"></i> Guest Lecture</a></li>
+                        <li><a href="volunteer.html"><i class="fas fa-hands-helping"></i> Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="reunion.html">Reunion</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1><i class="fas fa-university"></i> About Our Institution</h1>
+            <p>Discover our journey, values, and commitment to excellence in education</p>
+        </div>
+
+        <!-- About Overview -->
+        <div class="about-content">
+            <!-- Institution Overview -->
+            <section class="institution-overview">
+                <div class="overview-card">
+                    <div class="overview-text">
+                        <h2><i class="fas fa-graduation-cap"></i> Our Institution</h2>
+                        <div class="overview-intro">
+                            <p class="highlight-text">For over five decades, our institution has been a beacon of academic excellence, fostering innovation, research, and character development across multiple disciplines.</p>
+                        </div>
+                        
+                        <div class="overview-mission">
+                            <h3><i class="fas fa-target"></i> Our Mission</h3>
+                            <p>We are committed to providing world-class education that prepares students for global challenges while maintaining strong ethical foundations and cultural values.</p>
+                        </div>
+                        
+                        <div class="overview-environment">
+                            <h3><i class="fas fa-seedling"></i> Learning Environment</h3>
+                            <p>Our sprawling campus, state-of-the-art facilities, and distinguished faculty create an environment where students can thrive academically, personally, and professionally.</p>
+                        </div>
+                        
+                        <div class="overview-vision">
+                            <h3><i class="fas fa-lightbulb"></i> Our Vision</h3>
+                            <p>We believe in nurturing not just skilled professionals, but responsible global citizens who contribute meaningfully to society and drive positive change in their communities.</p>
+                        </div>
+                    </div>
+                    <div class="overview-image">
+                        <img src="campus.jpg" alt="Campus Overview" class="campus-img">
+                    </div>
+                </div>
+            </section>
+<!-- KSREI Institutions Gallery -->
+            <section class="institutions-gallery-section">
+                <h2><i class="fas fa-university"></i>  KSREI Institutions</h2>
+                <p class="section-subtitle">Discover our comprehensive educational ecosystem</p>
+                
+                <div class="institutions-single-grid">
+                    <!-- All 14 Institutions in Single Grid -->
+                    <div class="institution-item" onclick="visitWebsite('https://ksrct.ac.in')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrct.jpeg" alt="K.S.RANGASAMY COLLEGE OF TECHNOLOGY">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSRCT</h4>
+                            <p>K.S.Rangasamy College of Technology</p>
+                            <span class="institution-tag">Engineering</span>
+                        </div>
+                    </div>
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrce.ac.in')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrce.jpg" alt="K.S.Rangasamy College of Engineering">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSRCE</h4>
+                            <p>K.S.Rangasamy College of Engineering </p>
+                            <span class="institution-tag">Engineering</span>
+                        </div>
+                    </div>
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://www.ksrcas.edu/')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrcas.jpg" alt="KS Rangasamy College of Arts and Science">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSRCAS</h4>
+                            <p>KS Rangasamy College of Arts and Science</p>
+                            <span class="institution-tag">Arts & Science</span>
+                        </div>
+                    </div>
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrwomenarts.edu.in/')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrw.jpg" alt="KSR college of Arts and Science Women">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSRCAS W</h4>
+                            <p>KSR college of Arts and Science Women</p>
+                            <span class="institution-tag">Arts & Science</span>
+                        </div>
+                    </div>
+
+                    <div class="institution-item" onclick="visitWebsite('https://www.ksridsr.edu.in/')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrdental.jpg" alt="KSR Institute of Dental Science and Research">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR Dental</h4>
+                            <p>KSR Institute of Dental Science and Research</p>
+                            <span class="institution-tag">Health</span>
+                        </div>
+                    </div>
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrnursing.ac.in/')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrnursing.webp" alt="KS Rangasamy College of Nursing">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR Nursing</h4>
+                            <p>KS Rangasamy College of Nursing</p>
+                            <span class="institution-tag">Health</span>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrpharmacy.edu.in')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrphamacy.jpg" alt="K.S.Rangasamy College Of Pharmacy">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR Pharmacy</h4>
+                            <p>K.S.Rangasamy College Of Pharmacy</p>
+                            <span class="institution-tag">Health</span>
+                        </div>
+                    </div>
+
+                    <div class="institution-item" onclick="visitWebsite('https://www.ksrei.org/individual_institutions/health-sciences/ks-rangasamy-college-of-allied-health-science')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrnursing.webp" alt="KS Rangasamy College of Allied Health Science">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR Allied Health</h4>
+                            <p>KS Rangasamy College of Allied Health Science</p>
+                            <span class="institution-tag">Health</span>
+                        </div>
+                    </div>
+            
+                    <div class="institution-item" onclick="visitWebsite('https://ksrit.edu.in')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrit.webp" alt="K S Rangasamy Institute of Technology">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSRIT</h4>
+                            <p>K S Rangasamy Institute of Technology</p>
+                            <span class="institution-tag">Polytechnic & ITI</span>
+                        </div>
+                    </div>
+                    <div class="institution-item" onclick="visitWebsite('https://rriti.edu.in/')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksriti.jpg" alt="Smt. Rajammal Rangasamy Industrial Training Institute">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>Rajammal ITI</h4>
+                            <p>Smt. Rajammal Rangasamy Industrial Training Institute</p>
+                            <span class="institution-tag">Polytechnic & ITI</span>
+                        </div>
+                    </div>
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://www.ksrei.org/individual_institutions/polytechnic-&-iti/ksr-institute-of-industrial-school#)">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrit.webp" alt="K.S.R. Institute of Industrial School">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR Polytechnic</h4>
+                            <p>K.S.R. Institute of Industrial School</p>
+                            <span class="institution-tag">Polytechnic & ITI</span>
+                        </div>
+                    </div>
+
+                    <div class="institution-item" onclick="visitWebsite('https://ksrced.ac.in/')">
+                        <div class="institution-image">
+                            <img src="Colleges/Ksrcoe.jpg" alt="KSR College of Education">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR Education</h4>
+                            <p>KSR College of Education</p>
+                            <span class="institution-tag">TEACHER Education</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrakshara.edu.in')">
+                        <div class="institution-image">
+                            <img src="1.webp" alt="KSR Akshara Academy">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR CBSC</h4>
+                            <p>KSR Akshara Academy</p>
+                            <span class="institution-tag">School</span>
+                        </div>
+                    </div>
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrcbse.edu.in')">
+                        <div class="institution-image">
+                            <img src="2.jpg" alt="KSR Matriculation Higher Secondary School">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR MATRIC</h4>
+                            <p>KSR Matriculation Higher Secondary School</p>
+                            <span class="institution-tag">School</span>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="institution-item" onclick="visitWebsite('https://ksrresearch.edu.in')">
+                        <div class="institution-image">
+                            <img src="4.jpg" alt="Avvai KSR Metric Higher secondary school">
+                            <div class="visit-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                            </div>
+                        </div>
+                        <div class="institution-info">
+                            <h4>KSR School</h4>
+                            <p>Avvai KSR Metric Higher secondary school</p>
+                            <span class="institution-tag">SCHOOL</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Highlights -->
+            <section class="highlights-section">
+                <h2><i class="fas fa-star"></i> Key Highlights</h2>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Academic Excellence</h3>
+                        <p>Consistently ranked among top institutions with outstanding academic programs and faculty</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3>Global Recognition</h3>
+                        <p>International partnerships and collaborations with leading universities worldwide</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation Hub</h3>
+                        <p>State-of-the-art research facilities fostering innovation and technological advancement</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Strong Alumni Network</h3>
+                        <p>5000+ successful alumni making impact across industries and continents</p>
+                    </div>
+                </div>
+            </section>
+
+                <!-- Institution Summary -->
+                <div class="institutions-summary">
+                    <h3><i class="fas fa-chart-line"></i> KSREI Educational Ecosystem</h3>
+                    <div class="summary-stats">
+                        <div class="summary-stat">
+                            <span class="stat-number">14</span>
+                            <span class="stat-label">Institutions</span>
+                        </div>
+                        <div class="summary-stat">
+                            <span class="stat-number">30,000+</span>
+                            <span class="stat-label">Students</span>
+                        </div>
+                        <div class="summary-stat">
+                            <span class="stat-number">3,500+</span>
+                            <span class="stat-label">Faculty</span>
+                        </div>
+                        <div class="summary-stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Programs</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-section">
+                <h2><i class="fas fa-chart-bar"></i> Our Impact in Numbers</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-numberr">50+</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-numberr">20000+</div>
+                        <div class="stat-label">Alumni Worldwide</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-numberr">95%</div>
+                        <div class="stat-label">Placement Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-numberr">25+</div>
+                        <div class="stat-label">Research Centers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-numberr">200+</div>
+                        <div class="stat-label">Industry Partners</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Leadership Message -->
+            <section class="leadership-section">
+                <div class="leadership-card">
+                    <div class="leadership-content">
+                        <h2><i class="fas fa-quote-left"></i> Message from Leadership</h2>
+                        <blockquote>
+                            "Education is not just about acquiring knowledge; it's about transforming lives and shaping the future. At our institution, we are committed to nurturing tomorrow's leaders who will make a positive impact on society."
+                        </blockquote>
+                        <div class="leadership-info">
+                            <div class="leader-details">
+                                <h4>Dr. John Smith</h4>
+                                <p>Principal & Chief Academic Officer</p>
+                            </div>
+                            <div class="leader-image">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="about-cta">
+                    <h2><i class="fas fa-handshake"></i> Join Our Community</h2>
+                    <div class="cta-buttons">
+                        <a href="alumni.html" class="btn-secondary">
+                            <i class="fas fa-users"></i> Connect with Alumni
+                        </a>
+                        <a href="contact.html" class="btn-secondary">
+                            <i class="fas fa-envelope"></i> Contact
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="social-media">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <p>&copy; 2025 KSREI Alumni Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
